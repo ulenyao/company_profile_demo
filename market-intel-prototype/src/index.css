@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple card look */
+.card { @apply rounded-2xl border bg-white shadow-sm; }
+.card-header { @apply border-b px-4 py-3; }
+.card-title { @apply text-base font-semibold flex items-center gap-2; }
+.card-content { @apply p-4; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-3 py-2 border bg-white hover:bg-neutral-50; }
+.btn-primary { @apply bg-black text-white hover:bg-neutral-800; }
+.input { @apply w-full rounded-xl border px-3 py-2 bg-white; }
+.badge { @apply inline-flex items-center rounded-full border px-2 py-0.5 text-xs; }
+.separator { @apply my-6 border-t; }
+.tabs-list { @apply grid w-full rounded-xl border bg-white p-1; }
+.tabs-trigger { @apply text-sm px-3 py-2 rounded-lg hover:bg-neutral-50 data-[state=active]:bg-black data-[state=active]:text-white; }
+.select { @apply rounded-xl border px-3 py-2 bg-white; }
+.skeleton { @apply animate-pulse rounded-xl bg-neutral-200; min-height: 2rem; }
